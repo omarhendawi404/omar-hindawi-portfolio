@@ -1,0 +1,9 @@
+* text=auto
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.woff binary
+*.webp binary
+*.jpeg binary
+*.png binary
+*.pdf binary
