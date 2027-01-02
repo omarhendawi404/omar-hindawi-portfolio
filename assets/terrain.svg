@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 820" stroke="#17213d" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <defs>
+  <pattern id="lines" width="6" height="6" patternTransform="rotate(33)" patternUnits="userSpaceOnUse"><path d="M0 0V6" stroke-width="2" opacity=".45"/></pattern>
+  <pattern id="stones" width="247" height="122" patternUnits="userSpaceOnUse">
+   <g stroke-width="1.5" opacity=".3">
+    <path d="M24 11q-4 2-2 6l6-3ZM171 29q3-6 8 0t-8 0ZM131 92l4-5 5 2-1 6ZM63 70q-5 1-5 5t6-1Z"/>
+    <path d="M21 86v1M33 80h1M61 30h1M116 64l1 1M101 17l1-1M240 63v1M76 112v1M182 74h1M187 80h1M204 94v1" stroke-width="2.6"/>
+   </g>
+  </pattern>
+  <g id="grass"><path d="m0 0-5-16L3-2 4-22 6-4 14-17 10 0M-1-2l-10-7m24 6 7-4" stroke-width="1.7"/></g>
+  <g id="fossil" stroke-width="2.6">
+   <path d="M20 27c-11 16-47 9-52-14-8-36 22-58 45-49C29-31 39-16 34-2 26 27-8 24-11 5c-4-25 28-23 26-10C13 6 2 7 1 0l2-3"/>
+   <path d="M20 26 15 17M7 34 4 20M-8 34l3-15M-20 27l9-13M-30 16l14-7M-33 2l14-1M-32-14l15 7M-21-30l11 14M-6-36l4 16M10-36 7-20M25-27l-9 10M32-15 20-8M31 2l-8-3"/>
+  </g>
+  <g id="key" stroke-width="3.3" fill="#ffb47a"><path d="M0 10a13 13 0 1 1 8 0v34H2v-5h-9v-7h8v-5h-7v-6h6Z"/><circle cx="4" cy="-3" r="5" fill="#e8dfc8"/></g>
+ </defs>
+ <path d="M0 28Q33 24 76 28T180 28 266 27 398 28 540 28 700 27 800 28V90H0Z" fill="#ebe0ca" stroke="none"/>
+ <path d="M0 28Q33 24 76 28T180 28 266 27 398 28 540 28 700 27 800 28" stroke-width="2.3"/>
+ <path d="M0 30H800V68L772 52 686 79 621 50 592 62 544 48 479 71 418 59 371 81 323 50 245 79 208 60 171 69 111 46 82 73 52 46 0 61Z" fill="url(#lines)" stroke="none"/>
+ <use href="#grass" x="325" y="29"/><use href="#grass" transform="translate(671 27) scale(.8)"/><use href="#grass" transform="translate(140 28) scale(.58)"/>
+ <path d="M0 30H800V430H0Z" fill="url(#stones)" stroke="none"/>
+ <path d="M57 32q-12 38 1 51l-13 22 3 28M57 83l10 9 4 22M359 35l15 37-12 17 10 38-6 11M375 74l5 17M584 28l-8 39 4 32 15 22-5 30M578 93l-7 15-2 21" opacity=".44"/>
+ <path d="M0 254q51 12 117 0t105-2 143 1 158 3 154 0 123-2v51H0Z" fill="#d2c4ab" stroke-width="1" stroke-opacity=".3"/>
+ <path d="M0 405q89-21 179 0t138 2 158-1 142 5 183-6V471H0Z" fill="#253354" stroke-width="2"/>
+ <path d="M0 412q97-21 188 3t141-1 148 2 153 2 170-6" stroke-width="2.1" stroke="#b7aa8e" opacity=".55"/>
+ <path d="M0 725q139-40 282 0t213 9 305-9v95H0Z" fill="#18213f" stroke="none"/>
+ <path d="M0 430H800V820H0Z" fill="url(#stones)" opacity=".55" stroke="none" style="filter:invert(1)"/>
+ <g opacity=".6"><use href="#fossil" transform="translate(483 190) rotate(-20) scale(.87)"/><use href="#key" transform="translate(106 172) rotate(41) scale(.91)"/><use href="#fossil" transform="translate(289 332) rotate(41) scale(.56)"/></g>
+ <g stroke="#f6e4c9" opacity=".42"><use href="#fossil" transform="translate(571 660) rotate(55) scale(.68)"/><use href="#key" transform="translate(61 516) rotate(-32)"/></g>
+</svg>

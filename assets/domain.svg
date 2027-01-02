@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 220" fill="none" stroke="#18213f" stroke-linejoin="round" stroke-linecap="round">
+ <defs>
+  <pattern id="h" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(36)"><path d="M0 0V5" opacity=".58" stroke-width="2"/></pattern>
+  <pattern id="p" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".7" fill="#18213f" stroke="none"/></pattern>
+ </defs>
+ <ellipse cx="161" cy="215" rx="125" ry="4" fill="url(#h)" stroke="none"/>
+ <g stroke-width="3.2">
+  <path d="M121 191 95 207 96 214H233L234 207 201 190Z" fill="#fee1ac"/>
+  <path d="M104 206H232V213H104Z" fill="url(#h)"/>
+  <rect x="62" y="16" width="221" height="177" rx="14" fill="#18213f"/>
+  <rect x="55" y="11" width="222" height="176" rx="13" fill="#ffe8c5"/>
+  <rect x="58" y="14" width="216" height="170" rx="11" fill="url(#p)" stroke="none" opacity=".7"/>
+  <rect x="68" y="25" width="196" height="146" rx="7" fill="#f8f4ec"/>
+  <circle cx="164" cy="98" r="59" fill="#a7c4da"/>
+  <path d="M108 79Q161 109 221 82M109 116Q166 137 219 113M165 40Q108 97 164 156M166 40Q222 99 166 156M165 40V155M122 59Q166 77 207 57" stroke-width="2.1"/>
+  <path d="M108 90q8 51 66 48 22 0 41-16-19 39-62 32-43-8-45-64Z" fill="url(#h)" stroke-width="1"/>
+  <path d="M210 62 233 98 190 98Z" fill="#ff7538"/>
+  <path d="M211 76V84m0 6v1" stroke-width="4.5"/>
+  <path d="M114 150 65 210Q54 224 40 212T38 191L93 136Z" fill="#ff7135"/>
+  <path d="M46 213 108 143 115 150 65 211Q54 219 46 213Z" fill="url(#h)" stroke-width="1"/>
+  <path d="M82 145 106 166 116 153 93 133Z" fill="#fff0cc"/>
+  <circle cx="134" cy="115" r="47" fill="#fff0cc"/>
+  <circle cx="134" cy="115" r="41" fill="url(#h)"/>
+  <circle cx="134" cy="115" r="35" fill="#fbf8ef"/>
+  <path d="M125 107 143 126M124 126 143 107" stroke="#f4622d" stroke-width="8"/>
+ </g>
+ <path d="M109 111Q112 94 125 92M106 118v3M46 192l31-33" stroke-width="2"/>
+ <path d="M71 17H258M59 24V89M75 178h92M211 179h47M271 88v58"/>
+</svg>

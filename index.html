@@ -5,15 +5,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Omar Hindawi | SEO Specialist in Giza, Egypt</title>
   <meta name="description" content="Explore Omar Hindawi’s SEO case studies in e-commerce and real estate, from domain migration and indexing recovery to keyword research and content strategy.">
-  <meta name="theme-color" content="#faf8f1">
+  <meta name="theme-color" content="#f7f3ea">
   <link rel="icon" type="image/svg+xml" href="assets/brand.svg">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="motion.css">
+  <script>
+    if ((!location.hash || location.hash === '#home') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('sketching');
+      setTimeout(() => { if (!document.documentElement.classList.contains('motion')) document.documentElement.classList.remove('sketching'); }, 9000);
+    }
+  </script>
   <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","name":"Omar Hindawi","alternateName":"عمر هنداوي","jobTitle":"SEO Specialist","sameAs":["https://www.linkedin.com/in/omar-hindawi7/"],"knowsAbout":["Technical SEO","Search engine optimization","Content strategy","Keyword research"],"workLocation":{"@type":"Place","name":"Giza, Egypt"}}}
   </script>
 </head>
 <body>
   <svg aria-hidden="true" class="symbols" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="barrel" x2="0" y2="1">
+        <stop stop-color="#cf4311"/><stop offset=".15" stop-color="#ff9350"/><stop offset=".46" stop-color="#ff6b30"/><stop offset=".86" stop-color="#fc5824"/><stop offset="1" stop-color="#a82d15"/>
+      </linearGradient>
+      <linearGradient id="cap" x2="0" y2="1">
+        <stop stop-color="#0c1737"/><stop offset=".28" stop-color="#35477b"/><stop offset=".58" stop-color="#202e55"/><stop offset="1" stop-color="#0f1736"/>
+      </linearGradient>
+    </defs>
+    <symbol id="marker" viewBox="-2 -16 190 32">
+      <g stroke="#101b3f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M1 0Q4-4 17-5V5Q4 4 1 0Z" fill="#ff682c" stroke-width="1.7"/>
+        <path d="M14-5 27-9 32-12H48V12H32L27 9 14 5Z" fill="url(#cap)"/>
+        <path d="M33-12Q91-13 161-12V12Q91 13 33 12Z" fill="url(#barrel)"/>
+        <path d="M153-12Q157-13 180-12Q186-11 185-1T181 12H153Z" fill="url(#cap)"/>
+        <path d="M25-9Q28-1 25 9M29-10Q31 1 29 10M150-11V11M157-11V11" fill="none" stroke-width="1.4"/>
+        <path d="M37-7 121-7M129-7H146M162-8H180" stroke="#fff6db" stroke-width="2.6" opacity=".95"/>
+        <path d="M39-3 69-3M82-3h47M40 8h107M15-3l8-2M160-4h20M161 0h19M160 5h20" stroke="#fcedd8" stroke-width="1" opacity=".57"/>
+        <path d="M38 10 148 9M159 8h20" opacity=".23"/>
+      </g>
+    </symbol>
     <symbol id="chat" viewBox="0 0 24 24"><path d="M21.5 11.5c0 5-4.2 8.8-9.5 8.8-1.6 0-3.1-.3-4.6-1L2.5 21l1.4-5a8 8 0 0 1-1.4-4.5c0-4.9 4.2-8.7 9.5-8.7s9.5 3.8 9.5 8.7Z"/><path d="M7.6 11.7h.1m4.2 0h.1m4.3 0h.1" stroke-width="2.5"/></symbol>
     <symbol id="download" viewBox="0 0 24 24"><path d="M12 2.6v12.6m-5-5 5 5 5-5M3.6 15.3v4a1.7 1.7 0 0 0 1.7 1.6h13.4a1.7 1.7 0 0 0 1.7-1.7v-3.9"/></symbol>
     <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.6 1.6h16.8a2 2 0 0 1 2 2v16.8a2 2 0 0 1-2 2H3.6a2 2 0 0 1-2-2V3.6a2 2 0 0 1 2-2ZM5 9.5h3v9.6H5zM6.5 4.6a1.77 1.77 0 1 0 0 3.54 1.77 1.77 0 0 0 0-3.54Zm3.55 4.9h2.9v1.3h.04a3.17 3.17 0 0 1 2.87-1.56c3.04 0 3.64 2 3.64 4.6v5.26h-3.02v-4.68c0-1.13-.02-2.58-1.58-2.58-1.56 0-1.82 1.23-1.82 2.5v4.76h-3.03z"/></symbol>
@@ -29,6 +56,7 @@
     <symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.6"/><path d="m16 16 5.8 5.8M6.5 10h7M10 6.5v7"/></symbol>
   </svg>
   <a class="skip" href="#main" data-ar="انتقل إلى المحتوى">Skip to content</a>
+  <div class="reading-progress" aria-hidden="true"></div>
   <header class="site-header">
     <div class="wrap nav-row">
       <a class="brand" href="#home"><img src="assets/brand.svg" width="42" height="42" alt=""><span data-ar="عمر هنداوي">Omar Hindawi</span></a>
@@ -51,7 +79,7 @@
       <div class="wrap hero">
         <div class="hero-copy">
           <p class="hand hello" data-ar="أهلًا، أنا عمر هنداوي">Hi, I’m Omar Hindawi</p>
-          <h1 id="intro"><span data-ar="بساعد عملاءك">I turn search</span><br><span data-ar="يلاقوك ">into </span><span class="highlight" data-ar="على جوجل.">growth.</span></h1>
+          <h1 id="intro"><span data-ar="بساعد عملاءك">I turn search</span><br><span data-ar="يلاقوك ">into </span><span class="highlight"><span data-ar="على جوجل.">growth.</span><svg class="swash" viewBox="0 0 320 22" preserveAspectRatio="none" aria-hidden="true"><path d="M6 16Q64 6 139 8T312 11" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="11" pathLength="1"/><path d="M6 16Q74 5 149 8T315 12" fill="none" stroke="#ff8e4e" stroke-width="2" pathLength="1"/></svg></span></h1>
           <p class="intro"><strong data-ar="متخصص في تحسين محركات البحث. ">I’m an SEO Specialist. </strong><span data-ar="بحل مشاكل الزحف والفهرسة، وببني خطط محتوى على أساس اللي عملاءك بيدوّروا عليه فعلًا.">I fix technical issues and build content strategies that help the right customers find you on Google.</span></p>
           <div class="hero-ctas">
             <a class="pill primary" href="#work" data-ar="شوف أعمالي">View my work</a>
@@ -94,8 +122,14 @@
               <path d="M158 62h14m-7-7v14M490 410l16 3m-7-10-3 17" stroke-width="3.3"/>
             </g>
           </svg>
+          <canvas class="drawing" aria-hidden="true"></canvas>
           <img class="portrait" src="assets/omar.webp" width="1122" height="1402" alt="" fetchpriority="high">
         </div>
+        <button class="replay" type="button">
+          <svg class="quill parked" viewBox="0 0 190 32" aria-hidden="true"><use href="#marker"/></svg>
+          <span data-ar="ارسم تاني">Replay intro</span>
+        </button>
+        <svg class="quill hero-pen" viewBox="0 0 190 32" aria-hidden="true"><use href="#marker"/></svg>
       </div>
     </section>
     <aside class="results" aria-label="Featured project results" data-label-ar="نتائج مشروع مختار">
@@ -108,6 +142,61 @@
         <div class="metric"><svg class="icon"><use href="#target"/></svg><div><b dir="ltr">2.3%</b><span data-ar="متوسط نسبة النقر">Average CTR</span></div></div>
       </div>
     </aside>
+    <section id="story" aria-label="An illustrated SEO case study" data-label-ar="قصة مصوّرة من شغلي في السيو">
+      <div class="scene">
+        <div class="story-copy wrap">
+          <div class="chapter-line">
+            <span class="hand" data-ar="من كشكول شغلي">From my notebook</span>
+            <span class="step" dir="ltr"><b>01</b> / 06</span>
+          </div>
+          <div class="chapters">
+            <div class="chapter current">
+              <h2 data-ar="فين راحت النقرات؟">Where did the clicks go?</h2>
+              <p data-ar="في موقع سعودي، صفحات مهمة اختفت من جوجل. مع كل صفحة بتختفي، الموقع كان بيخسر زيارات.">Key pages on a Saudi website disappeared from Google. As those pages dropped out, search traffic fell.</p>
+            </div>
+            <div class="chapter">
+              <h2 data-ar="بدأت بالصفحات اللي اختفت.">I started with the missing pages.</h2>
+              <p data-ar="راجعت تقرير الفهرسة في Search Console علشان أحدد الصفحات اللي خرجت من نتائج البحث.">I used the indexing report in Search Console to identify which pages Google had dropped.</p>
+            </div>
+            <div class="chapter">
+              <h2 data-ar="قارنت الروابط، صفحة بصفحة.">I checked the URLs one by one.</h2>
+              <p data-ar="قارنت تقرير جوجل بنتائج الزحف على الموقع. هل الصفحات اللي قدرنا نوصل لها موجودة في فهرس جوجل؟">I compared the report with a site crawl. Which pages could the crawler reach that were missing from Google’s index?</p>
+            </div>
+            <div class="chapter">
+              <h2 data-ar="المشكلة وصلت للدومين.">The trail led to the domain.</h2>
+              <p data-ar="المشكلة كانت في الدومين نفسه. قبل النقل، حدّدت لكل رابط قديم الصفحة المقابلة ليه على الدومين الجديد.">I traced the issue to the domain. Before the move, I matched each old URL to its destination on the new domain.</p>
+            </div>
+            <div class="chapter">
+              <h2 data-ar="لكل صفحة طريق جديد.">Every page got a new route.</h2>
+              <p data-ar="نفّذت تحويلات 301 دائمة علشان الزائر وجوجل يوصلوا من أي رابط قديم للصفحة الصح على الدومين الجديد.">I set up permanent 301 redirects so visitors and Google could follow each old link to the right page on the new domain.</p>
+            </div>
+            <div class="chapter">
+              <h2 data-ar="النقرات بدأت ترجع.">The clicks started coming back.</h2>
+              <p data-ar="خلال أسابيع، الصفحات بدأت ترجع لفهرس جوجل، والنقرات زادت تاني. تقدر تشوف التقارير من الدومينين.">Within weeks, pages started returning to Google’s index and search traffic began to recover.</p>
+              <button type="button" class="study-link" data-study="migration" data-ar="شوف تقارير جوجل">See the Search Console reports</button>
+            </div>
+          </div>
+        </div>
+        <div class="world" aria-hidden="true">
+          <div class="earth"></div>
+          <div class="station"><div class="sign falling"></div><b data-ar="تراجع الزيارات">Traffic drop</b></div>
+          <div class="station"><div class="spot clipboard"></div><b data-ar="تقرير الفهرسة">Indexing report</b></div>
+          <div class="station"><div class="spot cards"></div><b data-ar="بيانات الزحف">Crawl data</b></div>
+          <div class="station"><div class="domain"></div><b data-ar="مشكلة الدومين">Domain issue</b></div>
+          <div class="station underground"><div class="spot laptop"></div><b data-ar="تحويلات 301">301 redirects</b></div>
+          <div class="station"><div class="sign rising"></div><b data-ar="عودة النقرات">Recovery</b></div>
+          <svg class="route" viewBox="-60 -6 646 164">
+            <path fill="none" stroke="#ff692d" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.9"/>
+          </svg>
+        </div>
+        <svg class="quill story-pen" viewBox="0 0 190 32" aria-hidden="true"><use href="#marker"/></svg>
+        <div class="story-foot wrap">
+          <a class="walk" href="#story"><span aria-hidden="true">↓</span> <span data-ar="انزل مع القلم">Scroll to follow the pen</span></a>
+          <div class="steps" role="group" aria-label="Story chapters" data-label-ar="محطات القصة"></div>
+          <a href="#work" data-ar="تخطّي القصة">Skip this story</a>
+        </div>
+      </div>
+    </section>
     <section class="section wrap" id="work" aria-labelledby="work-title">
       <div class="section-head">
         <h2 id="work-title"><span data-ar="أعمال مختارة">Selected work</span><em>.</em></h2>
@@ -335,6 +424,7 @@
     </div>
     <div class="image-frame"><img alt=""></div>
   </dialog>
-  <script src="site.js"></script>
+  <script src="site.js?v=3"></script>
+  <script src="motion.js"></script>
 </body>
 </html>
